@@ -99,13 +99,14 @@ body {
   margin-bottom: 8px;
 }
 
-.tr { width: 62px; height: 86px; display: block; }
-.tr-rojo { color: var(--rojo); }
-.tr-cian { color: #2ec4c8; }
-.tr-lima { color: var(--lima); }
-.tr-rosa { color: var(--rosa); }
-.tripulacion .tr-cian { width: 54px; height: 74px; }
-.tripulacion .tr-lima { width: 54px; height: 74px; }
+.tr {
+  width: auto;
+  height: 108px;
+  display: block;
+  object-fit: contain;
+}
+.tripulacion .tr:first-child,
+.tripulacion .tr:last-child { height: 92px; }
 
 .insignia {
   width: 112px;
@@ -392,10 +393,10 @@ body {
 
 .fecha-tr {
   position: absolute;
-  right: 8px;
-  bottom: 8px;
-  width: 78px;
-  height: 108px;
+  right: 6px;
+  bottom: 0;
+  width: auto;
+  height: 132px;
 }
 
 .hora {
@@ -587,9 +588,11 @@ body {
   display: flex;
   justify-content: center;
   align-items: flex-end;
-  gap: 10px;
+  gap: 6px;
   margin-top: 8px;
 }
+
+.fila-tr .tr { height: 96px; }
 
 .rsvp {
   padding: 32px 24px 0;
