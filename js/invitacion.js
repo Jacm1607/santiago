@@ -1,5 +1,5 @@
 (function () {
-  var FIESTA = new Date("2026-12-08T15:30:00-04:00");
+  var FIESTA = new Date("2026-12-12T16:30:00-04:00");
   var VIDEO_ID = "OXXoI2MF-Gs";
 
   var dias = document.getElementById("dias");
