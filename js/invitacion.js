@@ -1,6 +1,6 @@
 (function () {
   var FIESTA = new Date("2026-12-08T15:30:00-04:00");
-  var VIDEO_ID = "q_fmOUwnzYM";
+  var VIDEO_ID = "OXXoI2MF-Gs";
 
   var dias = document.getElementById("dias");
   var horas = document.getElementById("horas");
@@ -80,7 +80,7 @@
   function mostrarEnlace() {
     boton.hidden = true;
     ayuda.hidden = false;
-    estado.textContent = "Escucha la canción";
+    estado.textContent = "Escuchar el audio";
   }
 
   window.onYouTubeIframeAPIReady = function () {
@@ -101,14 +101,14 @@
         onReady: function () {
           listoPlayer = true;
           boton.disabled = false;
-          estado.textContent = "Dale play";
+          estado.textContent = "Iniciar misión";
           pintarProgreso();
         },
         onStateChange: function (evento) {
           var suena = evento.data === YT.PlayerState.PLAYING;
           boton.classList.toggle("is-playing", suena);
-          boton.setAttribute("aria-label", suena ? "Pausar la canción" : "Reproducir la canción");
-          estado.textContent = suena ? "Sonando" : "Dale play";
+          boton.setAttribute("aria-label", suena ? "Pausar el audio" : "Iniciar la misión");
+          estado.textContent = suena ? "Misión en curso" : "Iniciar misión";
           if (suena) seguir();
           else pararSeguimiento();
         },

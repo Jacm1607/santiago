@@ -3,63 +3,64 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Santiago Mendez | Mi tercer añito</title>
-  <meta name="description" content="Te invitamos al tercer añito de Santiago Mendez. Martes 8 de diciembre, 15:30. Av. G77, Barrio Santa Clara.">
-  <meta name="theme-color" content="#6ec4f5">
-  <meta property="og:title" content="Santiago Mendez — Mi tercer añito">
-  <meta property="og:description" content="Martes 8 de diciembre, 15:30 · Av. G77, Barrio Santa Clara">
+  <title>Ian Santiago Méndez Terceros | Misión: 4 añitos</title>
+  <meta name="description" content="Misión: los 4 añitos de Ian Santiago Méndez Terceros. Martes 8 de diciembre, 15:30. Urb. Patujú, c/3, casa #15.">
+  <meta name="theme-color" content="#070b18">
+  <meta property="og:title" content="Ian Santiago Méndez Terceros — Misión: 4 añitos">
+  <meta property="og:description" content="Martes 8 de diciembre, 15:30 · Urb. Patujú, c/3, casa #15">
   <meta property="og:type" content="website">
   <meta property="og:image" content="img/img-1.jpeg">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='28' rx='16' ry='20' fill='%233aa0ff'/%3E%3Cpath d='M32 48l-3 10h6z' fill='%233aa0ff'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect fill='%23070b18' width='64' height='64' rx='12'/%3E%3Ccircle cx='34' cy='30' r='14' fill='%2338fedb'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800&family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
   <main class="invitacion">
     <header class="hero">
-      <div class="cielo">
-        <div class="nubes" aria-hidden="true">
-          <span class="nube n1"></span>
-          <span class="nube n2"></span>
-          <span class="nube n3"></span>
-        </div>
-        <svg class="flor f1" viewBox="0 0 64 64" aria-hidden="true"><use href="#flor"/></svg>
-        <svg class="flor f2" viewBox="0 0 64 64" aria-hidden="true"><use href="#flor"/></svg>
-        <svg class="flor f3" viewBox="0 0 64 64" aria-hidden="true"><use href="#flor"/></svg>
-        <svg class="flor f4" viewBox="0 0 64 64" aria-hidden="true"><use href="#flor"/></svg>
+      <div class="espacio">
+        <div class="estrellas" aria-hidden="true"></div>
+        <svg class="nave" viewBox="0 0 80 100" aria-hidden="true">
+          <polygon points="40,4 66,68 14,68" fill="#d5def5"/>
+          <polygon points="40,16 56,68 24,68" fill="#6f7cff"/>
+          <circle cx="40" cy="40" r="8" fill="#38fedb"/>
+          <polygon points="14,66 2,86 28,74" fill="#c51111"/>
+          <polygon points="66,66 78,86 52,74" fill="#ed54ba"/>
+          <rect x="30" y="68" width="20" height="14" rx="3" fill="#3a425c"/>
+          <ellipse cx="40" cy="92" rx="7" ry="6" fill="#f6ff8a"/>
+        </svg>
 
-        <div class="globos" aria-hidden="true">
-          <span class="globo azul"></span>
-          <span class="globo amarillo"></span>
-          <span class="globo rojo"></span>
+        <div class="tripulacion" aria-hidden="true">
+          <svg class="tr tr-cian"><use href="#tripulante"/></svg>
+          <svg class="tr tr-rojo"><use href="#tripulante"/></svg>
+          <svg class="tr tr-lima"><use href="#tripulante"/></svg>
         </div>
 
-        <p class="numeral" aria-hidden="true">3</p>
+        <div class="insignia" aria-hidden="true"><span>4</span></div>
         <h1 class="nombre">
-          <span>Santiago</span>
-          <span>Mendez</span>
+          <span>Ian Santiago</span>
+          <span>Méndez Terceros</span>
         </h1>
-        <p class="subtitulo">Mi tercer añito</p>
+        <p class="subtitulo">Misión: 4 añitos</p>
       </div>
 
       <div class="player">
         <div id="yt"></div>
         <div class="player-ui">
-          <p id="player-estado" class="player-estado">Dale play</p>
-          <div id="barra" class="barra" role="slider" tabindex="0" aria-label="Progreso de la canción" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <p id="player-estado" class="player-estado">Iniciar misión</p>
+          <div id="barra" class="barra" role="slider" tabindex="0" aria-label="Progreso del audio" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
             <span id="barra-lleno" class="barra-lleno"></span>
           </div>
           <div class="tiempos">
             <span id="tiempo-actual">0:00</span>
             <span id="tiempo-total">0:00</span>
           </div>
-          <button id="play" class="play" type="button" aria-label="Reproducir la canción" disabled>
+          <button id="play" class="play" type="button" aria-label="Iniciar la misión" disabled>
             <span class="tri"></span>
           </button>
           <p id="player-ayuda" class="player-ayuda" hidden>
-            <a href="https://www.youtube.com/watch?v=q_fmOUwnzYM" target="_blank" rel="noopener noreferrer">Escuchar la canción</a>
+            <a href="https://www.youtube.com/watch?v=OXXoI2MF-Gs" target="_blank" rel="noopener noreferrer">Escuchar el audio</a>
           </p>
         </div>
         <button id="bajar" class="bajar" type="button">
@@ -69,50 +70,32 @@
       </div>
     </header>
 
-    <section id="bienvenida" class="bienvenida sol">
-      <p>Es una alegría inmensa acompañarte en cada pasito, entre risas, juegos y mucho amor, nuestro amado Santiago.</p>
-      <p>Con cariño, te invitamos a celebrar con nosotros este día tan especial y crear recuerdos inolvidables que quedarán por siempre en nuestro corazón.</p>
+    <section id="bienvenida" class="bienvenida">
+      <p>Tripulación, es una alegría inmensa acompañar a Ian Santiago en cada pasito, entre risas, juegos y mucho amor.</p>
+      <p>Con cariño los invitamos a esta misión: celebrar su día y guardar recuerdos que quedarán por siempre en nuestro corazón.</p>
     </section>
 
-    <section class="historia" aria-label="Un mensaje para Santiago">
-      <div class="torta" aria-hidden="true">
-        <svg viewBox="0 0 220 160">
-          <ellipse cx="110" cy="146" rx="78" ry="10" fill="#f3d27a"/>
-          <rect x="48" y="108" width="124" height="36" rx="10" fill="#ff8fab"/>
-          <rect x="48" y="108" width="124" height="12" rx="6" fill="#fff"/>
-          <rect x="62" y="74" width="96" height="36" rx="10" fill="#7ec8ff"/>
-          <rect x="62" y="74" width="96" height="12" rx="6" fill="#fff"/>
-          <rect x="78" y="44" width="64" height="32" rx="10" fill="#ffe14a"/>
-          <rect x="78" y="44" width="64" height="11" rx="6" fill="#fff"/>
-          <g stroke="#c47a3a" stroke-width="3" stroke-linecap="round">
-            <path d="M92 44V28"/><path d="M110 44V24"/><path d="M128 44V28"/>
-          </g>
-          <g>
-            <ellipse class="llama" cx="92" cy="24" rx="4" ry="7" fill="#ff7a18"/>
-            <ellipse class="llama l2" cx="110" cy="19" rx="4" ry="7" fill="#ffb703"/>
-            <ellipse class="llama l3" cx="128" cy="24" rx="4" ry="7" fill="#ff5d4a"/>
-          </g>
-          <circle cx="70" cy="126" r="4" fill="#ffe14a"/>
-          <circle cx="150" cy="126" r="4" fill="#ffe14a"/>
-          <circle cx="86" cy="92" r="4" fill="#fff"/>
-          <circle cx="134" cy="92" r="4" fill="#fff"/>
-        </svg>
+    <section class="historia" aria-label="Un mensaje para Ian Santiago">
+      <div class="panel-tareas" aria-hidden="true">
+        <p class="panel-titulo">Tareas</p>
+        <ul>
+          <li class="hecha">Llegar a la familia</li>
+          <li class="hecha">Enseñar amor puro</li>
+          <li>Celebrar los 4 añitos</li>
+        </ul>
       </div>
-      <p class="frase">Hace tres años llegó a nuestras vidas el milagro más hermoso...</p>
-      <p>Santiago nos enseñó, desde su primer suspiro, lo que es el amor más puro: ese que transforma, que ilumina y que da sentido a todo.</p>
-      <p class="cierre-historia">¡Acompáñanos a celebrar este día tan especial!</p>
+      <p class="frase">Hace cuatro años aterrizó en nuestras vidas el milagro más hermoso...</p>
+      <p>Ian Santiago nos enseñó, desde su primer suspiro, lo que es el amor más puro: ese que transforma, que ilumina y que da sentido a todo.</p>
+      <p class="cierre-historia">¡Únete a la misión y celebra este día tan especial!</p>
     </section>
 
     <section class="cuando" aria-label="Fecha y hora">
       <div class="fecha">
+        <p class="etiqueta">Misión</p>
         <p class="dia">Martes</p>
         <p class="numero-fecha">8</p>
         <p class="mes">Diciembre</p>
-        <div class="fecha-globos" aria-hidden="true">
-          <span class="mini azul"></span>
-          <span class="mini amarillo"></span>
-          <span class="mini rojo"></span>
-        </div>
+        <svg class="tr tr-rosa fecha-tr" aria-hidden="true"><use href="#tripulante"/></svg>
       </div>
       <div class="hora">
         <p class="reloj">15:30</p>
@@ -120,69 +103,71 @@
       </div>
     </section>
 
-    <section class="lugar sol" aria-label="Dirección">
-      <svg class="pin" viewBox="0 0 48 64" aria-hidden="true">
-        <path d="M24 2c-11 0-20 8.7-20 20.2C4 36.4 24 62 24 62s20-25.6 20-39.8C44 10.7 35 2 24 2z" fill="#e31b23"/>
-        <circle cx="24" cy="22" r="8" fill="#fff"/>
-      </svg>
-      <p class="direccion">Av. G77, Barrio Santa Clara</p>
-      <a class="btn btn-rojo" href="https://maps.app.goo.gl/SQ4NEMzFCbau5wNbA" target="_blank" rel="noopener noreferrer">Ver ubicación</a>
+    <section class="lugar" aria-label="Dirección">
+      <p class="etiqueta-mapa">Mapa</p>
+      <p class="direccion">Urb. Patujú, c/3, casa #15</p>
+      <a class="btn btn-cian" href="https://www.google.com/maps?q=-17.84925651550293,-63.194541931152344&amp;z=17&amp;hl=es" target="_blank" rel="noopener noreferrer">Abrir mapa</a>
     </section>
 
-    <section class="fotos" aria-label="Fotos de Santiago">
-      <figure>
-        <img src="img/img-1.jpeg" alt="Santiago Mendez sonriendo, con una paleta de colores en la mano" width="1536" height="2048">
+    <section class="fotos" aria-label="Fotos de Ian Santiago">
+      <figure class="credencial">
+        <figcaption><span class="punto rojo"></span> Tripulante</figcaption>
+        <img src="img/img-1.jpeg" alt="Ian Santiago Méndez Terceros sonriendo, con una paleta de colores en la mano" width="1536" height="2048">
+        <p class="placa">Ian Santiago</p>
       </figure>
-      <figure class="foto-recorte">
-        <img src="img/img-2.jpeg" alt="Santiago Mendez sentado de noche, con una iglesia iluminada detrás" width="735" height="1600">
+      <figure class="credencial foto-recorte">
+        <figcaption><span class="punto lima"></span> Tripulante</figcaption>
+        <div class="recorte">
+          <img src="img/img-2.jpeg" alt="Ian Santiago Méndez Terceros sentado de noche, con una iglesia iluminada detrás" width="735" height="1600">
+        </div>
+        <p class="placa">Méndez Terceros</p>
       </figure>
     </section>
 
     <section class="cuenta" aria-live="polite">
-      <p id="cuenta-titulo" class="cuenta-titulo">Faltan</p>
+      <p id="cuenta-titulo" class="cuenta-titulo">La misión empieza en</p>
       <div id="cuenta-cifras" class="cifras">
         <div><span id="dias">00</span><small>Días</small></div>
         <div><span id="horas">00</span><small>Horas</small></div>
         <div><span id="minutos">00</span><small>Minutos</small></div>
         <div><span id="segundos">00</span><small>Segundos</small></div>
       </div>
-      <p id="cuenta-listo" class="cuenta-listo" hidden>¡Llegó el día de Santiago!</p>
-      <div class="arco" aria-hidden="true">
-        <span class="globo azul"></span>
-        <span class="globo amarillo"></span>
-        <span class="globo rojo"></span>
-        <span class="globo azul"></span>
+      <p id="cuenta-listo" class="cuenta-listo" hidden>¡La misión de Ian Santiago ya empezó!</p>
+      <div class="fila-tr" aria-hidden="true">
+        <svg class="tr tr-rojo"><use href="#tripulante"/></svg>
+        <svg class="tr tr-cian"><use href="#tripulante"/></svg>
+        <svg class="tr tr-lima"><use href="#tripulante"/></svg>
+        <svg class="tr tr-rosa"><use href="#tripulante"/></svg>
       </div>
     </section>
 
     <section class="rsvp">
-      <svg class="flor flor-clara" viewBox="0 0 64 64" aria-hidden="true"><use href="#flor"/></svg>
-      <p>Tu presencia es muy importante para nosotros, confirma tu asistencia.</p>
-      <a class="btn btn-azul" id="whatsapp" href="https://wa.me/59169113464?text=%C2%A1Hola!%20Confirmo%20mi%20asistencia%20al%20cumplea%C3%B1os%20de%20Santiago%20Mendez." target="_blank" rel="noopener noreferrer">Aquí</a>
-      <p class="te-esperamos">¡Te esperamos!</p>
-      <div class="arco arco-final" aria-hidden="true">
-        <span class="globo rojo"></span>
-        <span class="globo amarillo"></span>
-        <span class="globo azul"></span>
-        <span class="globo rojo"></span>
-        <span class="globo amarillo"></span>
+      <p>Tu presencia es muy importante para la tripulación. Confirma tu asistencia.</p>
+      <a class="btn btn-confirmar" id="whatsapp" href="https://wa.me/59170486256?text=%C2%A1Hola!%20Confirmo%20mi%20asistencia%20al%20cumplea%C3%B1os%20de%20Ian%20Santiago%20M%C3%A9ndez%20Terceros." target="_blank" rel="noopener noreferrer">Confirmar</a>
+      <p class="te-esperamos">¡La tripulación te espera!</p>
+      <div class="fila-tr fila-final" aria-hidden="true">
+        <svg class="tr tr-lima"><use href="#tripulante"/></svg>
+        <svg class="tr tr-rosa"><use href="#tripulante"/></svg>
+        <svg class="tr tr-cian"><use href="#tripulante"/></svg>
       </div>
     </section>
   </main>
 
   <svg width="0" height="0" aria-hidden="true" focusable="false">
-    <symbol id="flor" viewBox="0 0 64 64">
-      <g fill="#ff3b30" stroke="#ffe14a" stroke-width="4">
-        <circle cx="32" cy="12" r="10"/>
-        <circle cx="32" cy="52" r="10"/>
-        <circle cx="12" cy="32" r="10"/>
-        <circle cx="52" cy="32" r="10"/>
-      </g>
-      <circle cx="32" cy="32" r="8" fill="#ffe14a"/>
+    <symbol id="tripulante" viewBox="0 0 80 110">
+      <rect x="6" y="40" width="16" height="30" rx="6" fill="currentColor" opacity="0.8"/>
+      <circle cx="44" cy="30" r="20" fill="currentColor"/>
+      <rect x="22" y="34" width="46" height="46" rx="20" fill="currentColor"/>
+      <ellipse cx="50" cy="30" rx="12" ry="9" fill="#c8fff6"/>
+      <ellipse cx="54" cy="27" rx="4" ry="2.5" fill="#fff" opacity="0.85"/>
+      <rect x="26" y="74" width="14" height="20" rx="6" fill="currentColor"/>
+      <rect x="46" y="74" width="14" height="20" rx="6" fill="currentColor"/>
+      <rect x="24" y="90" width="18" height="8" rx="3" fill="#1a1d2e"/>
+      <rect x="44" y="90" width="18" height="8" rx="3" fill="#1a1d2e"/>
     </symbol>
   </svg>
 
-  <p class="sr">Canción de la invitación en YouTube.</p>
+  <p class="sr">Audio de la invitación en YouTube.</p>
   <script src="js/invitacion.js"></script>
   <script src="https://www.youtube.com/iframe_api"></script>
 </body>
